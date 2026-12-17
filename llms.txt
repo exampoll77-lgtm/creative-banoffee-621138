@@ -1,0 +1,67 @@
+# Exampoll
+
+> Exampoll is an Indian education platform that helps students and parents choose colleges and courses in India, online and abroad. It offers free CUET UG 2027 mock tests, free notes, a list of colleges that accept CUET, and free counselling. Exampoll does not take commission to rank colleges.
+
+## CUET 2027
+- [CUET 2027: colleges, free notes, mock tests](https://exampoll.online/cuet): exam pattern, dates, syllabus, colleges accepting CUET, free study content
+- [CUET mock test: all subjects](https://exampoll.online/cuet-mock-test): free online tests for Science, Commerce, Arts, Language and General Test
+- [CUET Science mock tests](https://exampoll.online/cuet-science-mock-test)
+- [CUET Commerce mock tests](https://exampoll.online/cuet-commerce-mock-test)
+- [CUET Arts mock tests](https://exampoll.online/cuet-arts-mock-test)
+- [CUET Accountancy mock test](https://exampoll.online/cuet-accountancy-mock-test): free online practice test with answers and explanations
+- [CUET Business Studies mock test](https://exampoll.online/cuet-business-studies-mock-test): free online practice test with answers and explanations
+- [CUET Economics mock test](https://exampoll.online/cuet-economics-mock-test): free online practice test with answers and explanations
+- [CUET Mathematics mock test](https://exampoll.online/cuet-mathematics-mock-test): free online practice test with answers and explanations
+- [CUET History mock test](https://exampoll.online/cuet-history-mock-test): free online practice test with answers and explanations
+- [CUET Political Science mock test](https://exampoll.online/cuet-political-science-mock-test): free online practice test with answers and explanations
+- [CUET Geography mock test](https://exampoll.online/cuet-geography-mock-test): free online practice test with answers and explanations
+- [CUET Psychology mock test](https://exampoll.online/cuet-psychology-mock-test): free online practice test with answers and explanations
+- [CUET Sociology mock test](https://exampoll.online/cuet-sociology-mock-test): free online practice test with answers and explanations
+- [CUET Physics mock test](https://exampoll.online/cuet-physics-mock-test): free online practice test with answers and explanations
+- [CUET Chemistry mock test](https://exampoll.online/cuet-chemistry-mock-test): free online practice test with answers and explanations
+- [CUET Biology mock test](https://exampoll.online/cuet-biology-mock-test): free online practice test with answers and explanations
+- [CUET General Test mock test](https://exampoll.online/cuet-general-test-mock-test): free online practice test with answers and explanations
+- [CUET English mock test](https://exampoll.online/cuet-english-mock-test): free online practice test with answers and explanations
+- [CUET Hindi mock test](https://exampoll.online/cuet-hindi-mock-test): free online practice test with answers and explanations
+- [CUET colleges list 2027](https://exampoll.online/cuet-colleges-list): top CUET universities by NIRF 2025 rank, DU colleges, and CUET colleges on Exampoll with fees
+- [CUET syllabus 2027](https://exampoll.online/cuet-syllabus-2027): sections, pattern and subject-wise chapters
+- [CUET previous year question papers](https://exampoll.online/cuet-previous-year-question-papers): where to find official papers and how to practise
+- [CUET colleges in Jaipur](https://exampoll.online/cuet-colleges-in-jaipur): Jaipur universities that accept CUET, with fees
+- [CUET 2027 counselling batch](https://exampoll.online/cuet-counselling-batch): small-group course and college guidance (counselling, not coaching)
+
+## Colleges and courses
+- [Colleges](https://exampoll.online/colleges): compare verified colleges by city, course, fee and rating
+- [Courses](https://exampoll.online/courses): UG, PG and diploma courses and the colleges that offer each
+- [Online degrees](https://exampoll.online/online-degrees): UGC-recognised online programmes, how to choose an online university, and FAQs
+- [Study abroad](https://exampoll.online/study-abroad): foreign universities, courses and visa guidance
+- [Education loan](https://exampoll.online/education-loan): how education loans work and how to apply
+- [Career counselling](https://exampoll.online/career-counselling): free counselling to choose a course and college
+- [Blogs](https://exampoll.online/blogs): admission and exam guides
+
+## Full list
+- [All colleges and courses as plain text](https://exampoll.online/llms-full.txt)
+
+## Exam guides
+- [Entrance exams hub](https://exampoll.online/exams)
+- [NEET PG 2027](https://exampoll.online/exams/neet-pg)
+- [NEET UG 2027](https://exampoll.online/exams/neet-ug)
+- [JEE Main 2027](https://exampoll.online/exams/jee-main)
+- [CAT 2027](https://exampoll.online/exams/cat)
+- [CLAT 2027](https://exampoll.online/exams/clat)
+- [IPMAT 2027](https://exampoll.online/exams/ipmat)
+- Each guide states what is officially announced, what is from the last cycle, and what is awaited. Fees and dates come from news sources and must be confirmed on the official exam website.
+
+## Notes
+- Practice questions are written by Exampoll and are not NTA papers. Official CUET information: https://cuet.nta.nic.in
+
+- [IELTS preparation](https://exampoll.online/ielts-preparation): IELTS format, band score, university needs and an 8-week study plan
+- [Job Ready Skill Program](https://exampoll.online/job-ready-programs): programming, Power BI and digital marketing skills
+- [Programming course](https://exampoll.online/job-ready-programs/programming-course): coding course, fee Rs 34,999
+- [Power BI course](https://exampoll.online/job-ready-programs/power-bi-course): dashboards and reports, fee Rs 34,999
+- [Digital marketing course](https://exampoll.online/job-ready-programs/digital-marketing-course): SEO, social media and ads, fee Rs 34,999
+- [Generative Ai Prompt Engineering Course](https://exampoll.online/job-ready-programs/generative-ai-prompt-engineering-course): AI skill course, fee Rs 34,999
+- [Machine Learning Course](https://exampoll.online/job-ready-programs/machine-learning-course): AI skill course, fee Rs 34,999
+- [Data Science With Ai Course](https://exampoll.online/job-ready-programs/data-science-with-ai-course): AI skill course, fee Rs 34,999
+- [Python For Ai Course](https://exampoll.online/job-ready-programs/python-for-ai-course): AI skill course, fee Rs 34,999
+- [Ai For Digital Marketing Course](https://exampoll.online/job-ready-programs/ai-for-digital-marketing-course): AI skill course, fee Rs 34,999
+- [Ai Tools For Business Course](https://exampoll.online/job-ready-programs/ai-tools-for-business-course): AI skill course, fee Rs 34,999

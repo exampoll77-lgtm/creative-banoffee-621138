@@ -1,0 +1,91 @@
+# Exampoll: colleges and courses
+
+> Verified college and course listings from https://exampoll.online. Exampoll is free for students and does not take commission to rank colleges. Check fees and eligibility on the official college site before you apply.
+
+## Colleges
+- [American University of Sharjah](https://exampoll.online/college/aus-sharjah), Sharjah, UAE. Courses: B.Tech (CSE). A globally ranked university in Sharjah (QS ~272) with students from over 94 countries and a full-time faculty from 58 countries.
+- [Amity University Dubai](https://exampoll.online/college/amity-dubai), Dubai, UAE. Courses: BBA. An extension of India's Amity Education Group in Dubai International Academic City, popular for business, hospitality and technology programmes.
+- [Amity University Haryana](https://exampoll.online/college/amity-gurugram), Gurugram, Haryana. Courses: B.Tech (CSE). Part of the Amity Education Group, offering a wide range of UG/PG programmes with a multidisciplinary, corporate-style campus in Gurugram.
+- [Amity University Online](https://exampoll.online/college/amity-online), Noida, Uttar Pradesh. Courses: Online MBA. UGC-DEB entitled online degree programmes from the Amity Education Group, covering BBA, BCA, MBA, MCA and more.
+- [Amity University Rajasthan](https://exampoll.online/college/amity-jaipur), Jaipur, Rajasthan. Courses: BBA. Part of the Amity Education Group, approved by AICTE and UGC, offering a wide range of UG/PG/PhD programmes in Jaipur.
+- [Apex University](https://exampoll.online/college/apex-university-jaipur), Jaipur, Rajasthan. A private university in Jaipur offering engineering, management, pharmacy, science and humanities programmes.
+- [Arya College of Engineering & IT](https://exampoll.online/college/arya-college-jaipur), Jaipur, Rajasthan. A private engineering and IT college in Jaipur offering B.Tech, MBA and computer application programmes.
+- [Ashoka University](https://exampoll.online/college/ashoka-sonipat), Sonipat, Haryana. Courses: BA (Journalism & Mass Comm). A liberal-arts-focused private university known for rigorous academics and close faculty-student engagement.
+- [BITS Pilani, Dubai Campus](https://exampoll.online/college/bits-dubai), Dubai, UAE. Courses: B.Tech (CSE). A leading Indian university campus in the UAE known for engineering, science and technology education with strong research opportunities.
+- [Chandigarh University Online](https://exampoll.online/college/cu-online), Mohali, Punjab. Courses: Online MBA. UGC-entitled online degree programmes from Chandigarh University, covering MBA, BBA, BCA, MCA and more.
+- [DIT University](https://exampoll.online/college/dit-dehradun), Dehradun, Uttarakhand. Courses: B.Tech (CSE). A private university in Dehradun offering engineering, architecture and management programmes.
+- [Galgotias University](https://exampoll.online/college/galgotias-greaternoida), Greater Noida, Uttar Pradesh. Courses: B.Tech (CSE). A tech-forward private university in Greater Noida with strong placement numbers in IT and engineering roles.
+- [Global Institute of Technology](https://exampoll.online/college/global-institute-of-technology-jaipur), Jaipur, Rajasthan. A private engineering college in Jaipur offering B.Tech and management programmes.
+- [Graphic Era Hill University](https://exampoll.online/college/gehu-dehradun), Dehradun, Uttarakhand. Courses: B.Tech (CSE). A private university in Dehradun offering engineering, technology and management programmes with modern infrastructure.
+- [IIHMR University](https://exampoll.online/college/iihmr-university-jaipur), Jaipur, Rajasthan. A Jaipur university known for health management, hospital administration and public health education.
+- [IIS (Deemed to be University)](https://exampoll.online/college/iis-university-jaipur), Jaipur, Rajasthan. A deemed university in Jaipur offering engineering, management, commerce, science and design programmes.
+- [Integral University](https://exampoll.online/college/integral-lucknow), Lucknow, Uttar Pradesh. Courses: BCA. A multidisciplinary private university in Lucknow with its own medical college and hospital, serving central UP.
+- [Jagan Institute of Management Studies (JIMS) Rohini](https://exampoll.online/college/jims-rohini), New Delhi, Delhi. Courses: BBA. A GGSIPU-affiliated private management institute in Rohini, Delhi, popular for BBA, MBA, BCA and journalism programmes.
+- [Jagannath University Jaipur](https://exampoll.online/college/jagannath-university-jaipur), Jaipur, Rajasthan. A private university in Jaipur offering management, engineering, computer applications and allied programmes.
+- [Jagran Lakecity University](https://exampoll.online/college/jlu-bhopal), Bhopal, Madhya Pradesh. Courses: BBA. A private university in Bhopal recognised for management and liberal-arts-oriented programmes.
+- [Jain Online University](https://exampoll.online/college/jain-online), Bengaluru, Karnataka. Courses: Online MBA. A UGC-recognised private university offering popular online programmes such as MBA, MCA, MA and BBA.
+- [Jaipur National University](https://exampoll.online/college/jnu-jaipur), Jaipur, Rajasthan. A private university in Jaipur offering engineering, management, medical sciences, law and other programmes.
+- [Jamia Hamdard](https://exampoll.online/college/jamia-hamdard), New Delhi, Delhi. Courses: B.Com (Hons). A deemed private university in South Delhi known for pharmacy, medicine and allied health sciences alongside management and humanities.
+- [Jayoti Vidyapeeth Women's University](https://exampoll.online/college/jayoti-vidyapeeth-womens-university-jaipur), Jaipur, Rajasthan. A women's university in Jaipur offering programmes in science, commerce, arts, management and education.
+- [Jaypee Institute of Information Technology (JIIT)](https://exampoll.online/college/jiit-noida), Noida, Uttar Pradesh. Courses: B.Tech (CSE). Consistently rated among the best private engineering colleges in Delhi NCR, known for strong IT/CSE recruiter pull.
+- [JECRC University](https://exampoll.online/college/jecrc-jaipur), Jaipur, Rajasthan. Courses: B.Tech (CSE). A fast-growing private engineering university in Jaipur with modern infrastructure and industry partnerships.
+- [LNCT University](https://exampoll.online/college/lnct-bhopal), Bhopal, Madhya Pradesh. Courses: B.Tech (CSE). A well-known private engineering university in Bhopal with consistent placement performance and affordable programmes.
+- [LNM Institute of Information Technology (LNMIIT)](https://exampoll.online/college/lnmiit-jaipur), Jaipur, Rajasthan. A well-known technology institute in Jaipur focused on computer science, electronics, communication and mechanical engineering.
+- [Lovely Professional University (LPU Online)](https://exampoll.online/college/lpu-online), Jalandhar, Punjab. Courses: Online BBA. UGC-DEB entitled, NAAC A++ accredited online degree programmes from LPU, one of India's largest private universities.
+- [Maharaja's College](https://exampoll.online/college/maharajas-college-jaipur), Jaipur, Rajasthan. A government college in Jaipur affiliated to the University of Rajasthan, offering arts, science and commerce programmes.
+- [Maharani's College](https://exampoll.online/college/maharanis-college-jaipur), Jaipur, Rajasthan. A well-known government women's college in Jaipur, affiliated to the University of Rajasthan, offering arts, science and commerce programmes.
+- [Maharishi Arvind University](https://exampoll.online/college/maharishi-arvind-university-jaipur), Jaipur, Rajasthan. A private university in Jaipur offering engineering, management, science and humanities programmes.
+- [Mahatma Gandhi University of Medical Sciences and Technology](https://exampoll.online/college/mgumst-jaipur), Jaipur, Rajasthan. A private university in Jaipur offering medical, dental, nursing and allied health sciences programmes.
+- [Mahatma Jyoti Rao Phoole University](https://exampoll.online/college/mjrp-university-jaipur), Jaipur, Rajasthan. A private university in Jaipur offering programmes across engineering, management, science, commerce and humanities.
+- [Malaviya National Institute of Technology (MNIT) Jaipur](https://exampoll.online/college/mnit-jaipur), Jaipur, Rajasthan. One of the National Institutes of Technology, MNIT Jaipur is a leading government engineering and technology institute in Rajasthan.
+- [Manipal University Jaipur](https://exampoll.online/college/muj-jaipur), Jaipur, Rajasthan. Courses: B.Tech (CSE). Part of the reputed Manipal group, offering engineering, management and allied programmes with strong industry tie-ups in Jaipur.
+- [Manipal University Jaipur Online](https://exampoll.online/college/muj-online), Jaipur, Rajasthan. Courses: Online BBA. UGC-entitled online degrees in BBA, BCA, B.Com and more from the reputed Manipal group.
+- [Medi-Caps University](https://exampoll.online/college/medicaps-indore), Indore, Madhya Pradesh. Courses: B.Tech (CSE). A private university in Indore known for core engineering programmes, placements and industry collaborations.
+- [National Institute of Ayurveda](https://exampoll.online/college/national-institute-of-ayurveda-jaipur), Jaipur, Rajasthan. A deemed university in Jaipur dedicated to Ayurveda education, research and healthcare.
+- [NIMS University](https://exampoll.online/college/nims-university-jaipur), Jaipur, Rajasthan. A private university in Jaipur known for medical and health sciences along with engineering, management and other programmes.
+- [O.P. Jindal Global University](https://exampoll.online/college/opjgu-sonipat), Sonipat, Haryana. Courses: MBA. Widely regarded as one of India's top private universities, known especially for its law school, global faculty and research output.
+- [Pearl Academy Jaipur](https://exampoll.online/college/pearl-academy-jaipur), Jaipur, Rajasthan. A design and creative-industries institute in Jaipur offering programmes in fashion, design and communication.
+- [Poornima University](https://exampoll.online/college/poornima-jaipur), Jaipur, Rajasthan. Courses: B.Tech (CSE). A private university in Jaipur with a strong reputation for engineering, architecture and management programmes.
+- [Rajasthan University of Health Sciences (RUHS)](https://exampoll.online/college/ruhs-jaipur), Jaipur, Rajasthan. The state health sciences university of Rajasthan, based in Jaipur, with medical, dental, nursing, pharmacy and allied health colleges.
+- [RMIT University](https://exampoll.online/college/rmit-australia), Melbourne, Australia. Courses: BBA. A leading Australian university for design, technology and business, known for strong industry connections and practical learning.
+- [Rukmini Devi Institute of Advanced Studies (RDIAS)](https://exampoll.online/college/rdias-delhi), New Delhi, Delhi. Courses: MBA. A GGSIPU-affiliated, NAAC A-grade private institute in Delhi offering MBA, BBA and B.Com (Hons).
+- [S.S. Jain Subodh PG College](https://exampoll.online/college/subodh-college-jaipur), Jaipur, Rajasthan. A well-known UG and PG college in Jaipur affiliated to the University of Rajasthan, offering commerce, science and arts programmes.
+- [SAGE University Indore](https://exampoll.online/college/sage-indore), Indore, Madhya Pradesh. Courses: B.Tech (CSE). A NAAC A+ accredited private university in Indore known for an industry-oriented, innovation-driven curriculum.
+- [SGT University](https://exampoll.online/college/sgt-gurugram), Gurugram, Haryana. Courses: B.Tech (CSE). A multidisciplinary private university in Gurugram known for medical, engineering and allied health programmes.
+- [Sharda University](https://exampoll.online/college/sharda-greaternoida), Greater Noida, Uttar Pradesh. Courses: B.Tech (CSE). A large multidisciplinary private university in Greater Noida offering engineering, medicine, management and more, with its own hospital tie-up.
+- [Sharda University Online](https://exampoll.online/college/sharda-online), Greater Noida, Uttar Pradesh. Courses: Online BBA. UGC-entitled online degree programmes from Sharda University, including MBA, BBA, BCA and B.Com.
+- [Shiv Nadar University](https://exampoll.online/college/snu-greaternoida), Greater Noida, Uttar Pradesh. Courses: B.Tech (CSE). A research-intensive private university in Greater Noida known for engineering, sciences and liberal arts.
+- [SMS Medical College](https://exampoll.online/college/sms-medical-college-jaipur), Jaipur, Rajasthan. A leading government medical college in Jaipur, attached to the SMS Hospital.
+- [St. Xavier's College, Jaipur](https://exampoll.online/college/st-xaviers-college-jaipur), Jaipur, Rajasthan. A reputed private college in Jaipur offering UG and PG programmes in commerce, science, arts and management.
+- [Suresh Gyan Vihar University](https://exampoll.online/college/suresh-gyan-vihar-university-jaipur), Jaipur, Rajasthan. A private university in Jaipur offering engineering, management, science, law and humanities programmes.
+- [Swami Keshvanand Institute of Technology (SKIT)](https://exampoll.online/college/skit-jaipur), Jaipur, Rajasthan. A private engineering and management institute in Jaipur offering B.Tech, M.Tech, MBA and MCA programmes.
+- [The ICFAI University, Dehradun](https://exampoll.online/college/icfai-dehradun), Dehradun, Uttarakhand. Courses: MBA. A private university in Dehradun known for its case-study teaching methodology in management and law.
+- [The NorthCap University](https://exampoll.online/college/northcap-gurugram), Gurugram, Haryana. Courses: B.Tech (CSE). An engineering-focused private university in Gurugram with a strong emphasis on technical programmes and industry projects.
+- [University of Melbourne](https://exampoll.online/college/u-melbourne-australia), Melbourne, Australia. Courses: MBA. Australia's top-ranked university in most global rankings, offering a broad range of undergraduate and graduate programmes.
+- [University of Petroleum and Energy Studies (UPES)](https://exampoll.online/college/upes-dehradun), Dehradun, Uttarakhand. Courses: B.Tech (CSE). An industry-first private university in Dehradun known for specialisations in energy, technology and design.
+- [University of Rajasthan](https://exampoll.online/college/university-of-rajasthan), Jaipur, Rajasthan. A large state public university in Jaipur offering a wide range of UG, PG and research programmes in arts, science, commerce, law and management.
+- [University of Sharjah](https://exampoll.online/college/uos-sharjah), Sharjah, UAE. Courses: B.Tech (CSE). One of the more affordable, CAA-accredited universities in the UAE for international students, strong in engineering, medicine and IT.
+- [University of Toronto](https://exampoll.online/college/u-toronto-canada), Toronto, Canada. Courses: B.Tech (CSE). One of the world's leading research universities, consistently ranked among the top globally, with a wide range of programmes across every discipline.
+- [University of Waterloo](https://exampoll.online/college/u-waterloo-canada), Waterloo, Canada. Courses: B.Tech (CSE). Renowned for its co-op education model and strength in engineering, computer science and mathematics.
+- [Uttaranchal University](https://exampoll.online/college/uttaranchal-dehradun), Dehradun, Uttarakhand. Courses: BBA. A private university in Dehradun known for its Law College and multidisciplinary research across engineering, management and more.
+- [VIT Bhopal University](https://exampoll.online/college/vit-bhopal), Bhopal, Madhya Pradesh. Courses: B.Tech (CSE). Part of the VIT group, a recognised private engineering university in Central India, popular for CSE and emerging-tech programmes.
+- [Vivekananda Global University](https://exampoll.online/college/vgu-jaipur), Jaipur, Rajasthan. Courses: BBA. A NAAC A+ accredited private university in Jaipur established by the Rajasthan State Assembly, known for innovation-driven learning.
+- [Vivekananda Institute of Professional Studies](https://exampoll.online/college/vips-delhi), New Delhi, Delhi. Courses: BBA. A well-regarded GGSIPU-affiliated institute in Delhi offering BBA, BCA, law and journalism programmes.
+
+## Courses
+- [B.Com (Hons)](https://exampoll.online/courses/crs-bcom), UG, 3 Years
+- [B.Tech (CSE)](https://exampoll.online/courses/crs-btech-cse), UG, 4 Years
+- [B.Tech (Mechanical)](https://exampoll.online/courses/crs-btech-me), UG, 4 Years
+- [BA (Journalism & Mass Comm)](https://exampoll.online/courses/crs-ba-jmc), UG, 3 Years
+- [BBA](https://exampoll.online/courses/crs-bba), UG, 3 Years
+- [BCA](https://exampoll.online/courses/crs-bca), UG, 3 Years
+- [CUET 2027](https://exampoll.online/courses/crs_zd23axu), UG, 8
+- [Gen AI](https://exampoll.online/courses/crs_dtbxmts), Diploma, 1
+- [M.Tech (CSE)](https://exampoll.online/courses/crs-mtech-cse), PG, 2 Years
+- [MA (Economics)](https://exampoll.online/courses/crs-ma-eco), PG, 2 Years
+- [MBA](https://exampoll.online/courses/crs-mba), PG, 2 Years
+- [MCA](https://exampoll.online/courses/crs-mca), PG, 2 Years
+- [Online BBA](https://exampoll.online/courses/crs-online-bba), UG, 3 Years
+- [Online BCA](https://exampoll.online/courses/crs_y9m4ulu), UG, 3
+- [Online MBA](https://exampoll.online/courses/crs-online-mba), PG, 2 Years
+- [Online MCA](https://exampoll.online/courses/crs_4uypjvt), PG, 2
