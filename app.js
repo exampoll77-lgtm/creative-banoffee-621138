@@ -1143,7 +1143,7 @@ function pageHome(){
             <ul><li>After 12th and PG options</li><li>IELTS preparation</li><li>Exam pattern and more</li></ul>
             <span class="pw-go">Explore study abroad</span>
           </a>
-          <a class="pw-card" href="/job-ready-programs">
+          <a class="pw-card" href="/job-ready-programs" data-native>
             <span class="pw-ic"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg></span>
             <h3>Job Ready Skill Program</h3>
             <p>Practical skills to go with your degree.</p>
@@ -1789,7 +1789,7 @@ function pageStudyAbroad(country){
             <p class="uni-names">${cnames[n].slice(0,3).map(esc).join(' · ')}${cnames[n].length>3?' · +'+(cnames[n].length-3)+' more':''}</p>
             <span class="go">Explore ${esc(n)} →</span>
           </a>`).join('')}
-          <a class="country-card" href="/ielts-preparation">
+          <a class="country-card" href="/ielts-preparation" data-native>
             <div class="flag">📝</div>
             <h3>IELTS preparation</h3>
             <p>Full details: test format, band score, study plan</p>
