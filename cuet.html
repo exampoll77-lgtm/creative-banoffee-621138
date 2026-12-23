@@ -566,7 +566,7 @@ body.inner .hl h1{text-align:left;font-size:clamp(24px,3vw,32px)}
 @media(max-width:860px){.soon{grid-template-columns:1fr}}
 
 /* footer: same as the main Exampoll site */
-.site-footer{background:#0F172A;color:#C9C7DA;padding:56px 0 26px;margin-top:40px;font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.6}
+.site-footer{background:linear-gradient(135deg,#0B1A5E 0%,#3D1A9E 65%,#6A14C4 100%);color:#E3DCF7;padding:56px 0 26px;margin-top:40px;font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.6}
 .site-footer .wrap{max-width:1180px;padding:0 24px}
 .site-footer p{margin:0 0 16px}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:36px}
@@ -707,7 +707,7 @@ a.tl2{text-decoration:none}.tl2{display:flex;align-items:center;gap:16px;text-al
     <a href="/study-abroad">Study Abroad</a>
     <a href="/cuet" aria-current="page">CUET 2027</a>
     <a href="/education-loan">Education Loan</a>
-    <a href="tel:+919950389803">📞 Call us</a>
+    <a href="https://wa.me/919950389803" target="_blank" rel="noopener">WhatsApp us</a>
   </nav>
   <button class="scta" type="button" data-go="batch">Free counselling</button>
   <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="snav"><span></span><span></span><span></span></button>
@@ -1055,7 +1055,7 @@ a.tl2{text-decoration:none}.tl2{display:flex;align-items:center;gap:16px;text-al
       </div>
       <div><h5>Explore</h5><a href="/colleges">Colleges</a><a href="/courses">Courses</a><a href="/online-degrees">Online Degrees</a><a href="/study-abroad">Study Abroad</a><a href="/blogs">Blogs</a><a href="/education-loan">Education Loan</a><a href="/cuet">CUET 2027</a></div>
       <div><h5>Company</h5><a href="/about">About Us</a><a href="/our-promise">Our Promise</a><a href="/faqs">FAQs</a><a href="/contact">Contact</a></div>
-      <div><h5>Contact Us</h5><a href="tel:+919950389803">📞 Call us: 9950389803</a><a href="mailto:exampoll77@gmail.com">✉️ exampoll77@gmail.com</a><span style="color:#ABA9C6;font-size:13.5px;">📍 Udhyog Vihar Phase 5, Gurugram, Haryana</span></div>
+      <div><h5>Contact Us</h5><a href="https://wa.me/919950389803" target="_blank" rel="noopener">WhatsApp us</a><a href="mailto:ask@exampoll.online">✉️ ask@exampoll.online</a><a href="mailto:ashish@exampoll.co">✉️ ashish@exampoll.co</a><span style="color:#ABA9C6;font-size:13.5px;">📍 Udhyog Vihar Phase 5, Gurugram, Haryana</span></div>
       <div><h5>Legal</h5><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a></div>
     </div>
     <div class="footer-bottom">
@@ -1385,7 +1385,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('modal').
 function lerr(m){var e=document.getElementById('lead-toast');if(!e){e=document.createElement('div');e.id='lead-toast';e.setAttribute('role','alert');e.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#991B1B;color:#fff;padding:12px 20px;border-radius:12px;font-weight:700;z-index:99;max-width:92vw';document.body.appendChild(e)}e.textContent=m;e.hidden=false;clearTimeout(lerr.t);lerr.t=setTimeout(function(){e.hidden=true},4000)}
 function submitLead(t,d){
  var c=window.__SB;
- if(!c){lerr('Could not send right now. Please call us on 9950389803.');return Promise.resolve(false)}
+ if(!c){lerr('Could not send right now. Please WhatsApp us or try again.');return Promise.resolve(false)}
  var rest=[];Object.keys(d).forEach(function(k){if(d[k])rest.push(k+': '+d[k])});
  var rec={id:'enq_'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),name:d.name||'CUET visitor',mobile:d.phone||'',email:'',course:d.stream||'',college:'',location:d.pin||'',qualification:d.class||'',message:'[CUET page - '+t+'] '+rest.join(' | '),status:'New'};
  return c.from('enquiries').insert([rec]).then(function(r){if(r&&r.error)throw r.error;return true}).catch(function(){lerr('Could not send. Please check your connection and try again.');return false});

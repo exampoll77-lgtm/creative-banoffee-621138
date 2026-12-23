@@ -54,14 +54,21 @@
 ## Notes
 - Practice questions are written by Exampoll and are not NTA papers. Official CUET information: https://cuet.nta.nic.in
 
-- [IELTS preparation](https://exampoll.online/ielts-preparation): IELTS format, band score, university needs and an 8-week study plan
-- [Job Ready Skill Program](https://exampoll.online/job-ready-programs): programming, Power BI and digital marketing skills
-- [Programming course](https://exampoll.online/job-ready-programs/programming-course): coding course, fee Rs 34,999
-- [Power BI course](https://exampoll.online/job-ready-programs/power-bi-course): dashboards and reports, fee Rs 34,999
-- [Digital marketing course](https://exampoll.online/job-ready-programs/digital-marketing-course): SEO, social media and ads, fee Rs 34,999
-- [Generative Ai Prompt Engineering Course](https://exampoll.online/job-ready-programs/generative-ai-prompt-engineering-course): AI skill course, fee Rs 34,999
-- [Machine Learning Course](https://exampoll.online/job-ready-programs/machine-learning-course): AI skill course, fee Rs 34,999
-- [Data Science With Ai Course](https://exampoll.online/job-ready-programs/data-science-with-ai-course): AI skill course, fee Rs 34,999
-- [Python For Ai Course](https://exampoll.online/job-ready-programs/python-for-ai-course): AI skill course, fee Rs 34,999
-- [Ai For Digital Marketing Course](https://exampoll.online/job-ready-programs/ai-for-digital-marketing-course): AI skill course, fee Rs 34,999
-- [Ai Tools For Business Course](https://exampoll.online/job-ready-programs/ai-tools-for-business-course): AI skill course, fee Rs 34,999
+## Skill courses (Job Ready Skill Program)
+- [Job Ready Skill Program](https://exampoll.online/job-ready-programs): AI, coding, data and marketing courses with an Exampoll certificate
+- [Generative AI and Prompt Engineering course](https://exampoll.online/job-ready-programs/generative-ai-prompt-engineering-course): course fee Rs 34,999, topics, job scope and FAQs
+- [Machine Learning course](https://exampoll.online/job-ready-programs/machine-learning-course): course fee Rs 34,999, topics, job scope and FAQs
+- [Data Science with AI course](https://exampoll.online/job-ready-programs/data-science-with-ai-course): course fee Rs 34,999, topics, job scope and FAQs
+- [Python for AI course](https://exampoll.online/job-ready-programs/python-for-ai-course): course fee Rs 34,999, topics, job scope and FAQs
+- [AI for Digital Marketing course](https://exampoll.online/job-ready-programs/ai-for-digital-marketing-course): course fee Rs 34,999, topics, job scope and FAQs
+- [AI Tools for Business course](https://exampoll.online/job-ready-programs/ai-tools-for-business-course): course fee Rs 34,999, topics, job scope and FAQs
+- [Programming course](https://exampoll.online/job-ready-programs/programming-course): course fee Rs 34,999, topics, job scope and FAQs
+- [Power BI course](https://exampoll.online/job-ready-programs/power-bi-course): course fee Rs 34,999, topics, job scope and FAQs
+- [Digital Marketing course](https://exampoll.online/job-ready-programs/digital-marketing-course): course fee Rs 34,999, topics, job scope and FAQs
+
+## Study abroad support
+- [IELTS preparation](https://exampoll.online/ielts-preparation): IELTS format, timing, band score meaning, university score needs and an 8-week study plan
+
+## Contact
+- Email: ask@exampoll.online and ashish@exampoll.co
+- Free counselling: use the "Get free counselling" form on https://exampoll.online

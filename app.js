@@ -484,7 +484,12 @@ function render(){
   const app = document.getElementById('app');
   const route = State.route;
   // /cuet is the standalone static page cuet.html. If the host ignores _redirects, hand off to it.
-  if(route === '/cuet' && /^https?:/.test(location.protocol)){ location.replace('/cuet.html'); return; }
+  if(/^https?:/.test(location.protocol)){
+    const sp = String(route||'').replace(/\/+$/,'');
+    if(sp === '/cuet'){ location.replace('/cuet.html' + (location.search||'')); return; }
+    if(sp === '/exams'){ location.replace('/exams/index.html'); return; }
+    if(/^\/(exams\/[a-z0-9-]+|ielts-preparation|job-ready-programs|job-ready-programs\/[a-z0-9-]+|cuet-[a-z0-9-]+)$/.test(sp)){ location.replace(sp + '.html' + (location.search||'')); return; }
+  }
 
   // Preserve focus + cursor position across re-renders. render() rebuilds
   // #app's innerHTML from scratch every time, which used to yank focus
@@ -660,10 +665,11 @@ function hsInit(f){
 }
 
 /* ===== Student panel ===== */
-State.student = State.student || { user:null, profile:null, shortlist:[], attempts:[], enquiries:[], activity:[], tab:'overview', editing:false, saving:false, skip:false };
+State.student = State.student || { user:null, profile:null, shortlist:(function(){ try{ return JSON.parse(localStorage.getItem('ex_short')||'[]'); }catch(e){ return []; } })(), attempts:[], enquiries:[], activity:[], tab:'overview', editing:false, saving:false, skip:false };
 function stuPre(k){ const S=State.student||{}, u=S.user, p=S.profile||{}; if(!u) return ''; if(k==='name') return p.name||u.name||''; if(k==='email') return u.email||p.email||''; if(k==='phone') return p.phone||''; return ''; }
 function stuInitial(){ const u=State.student.user; const n=(State.student.profile&&State.student.profile.name)||(u&&(u.name||u.email))||'S'; return esc(String(n).trim().charAt(0).toUpperCase()); }
 function studentChip(){
+  return '';
   const u=State.student.user;
   return u ? `<a href="/student" class="stu-chip" title="My student panel">${u.avatar?`<img src="${esc(u.avatar)}" alt="" referrerpolicy="no-referrer">`:stuInitial()}<span>My panel</span></a>`
            : `<a href="/student" class="hdr-login"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.500 2 8 6"/></svg><span>Login</span></a>`;
@@ -701,7 +707,12 @@ async function studentLoad(){
 function isSaved(id){ return State.student.shortlist.includes(id); }
 function saveBtn(id){ const on=isSaved(id); return `<button type="button" class="sv-btn ${on?'on':''}" onclick="toggleSave('${esc(id)}')" aria-pressed="${on}">${on?'♥ In my shortlist':'♡ Add to shortlist'}</button>`; }
 async function toggleSave(id){
-  if(!State.student.user){ showToast('Log in with Google to add colleges to your shortlist'); go('/student'); return; }
+  if(!State.student.user){
+    let l=[]; try{ l=JSON.parse(localStorage.getItem('ex_short')||'[]'); }catch(e){}
+    const had=l.includes(id); l = had? l.filter(x=>x!==id) : [id].concat(l);
+    try{ localStorage.setItem('ex_short', JSON.stringify(l)); }catch(e){}
+    State.student.shortlist=l; showToast(had?'Removed from shortlist':'Added to shortlist'); render(); return;
+  }
   const on=isSaved(id);
   try{
     if(on){ const {error}=await sb.from('student_shortlist').delete().eq('college_id',id).eq('user_id',State.student.user.id); if(error) throw error; State.student.shortlist=State.student.shortlist.filter(x=>x!==id); showToast('Removed from shortlist'); }
@@ -759,8 +770,7 @@ function pageStudent(){
       <h1>Student panel</h1>
       <p>One login for everything you do on Exampoll.</p>
       <ul><li>Shortlist colleges and compare them later</li><li>See colleges and searches you looked at</li><li>Join free 1:1 counselling and track it</li><li>Keep every CUET mock test score</li></ul>
-      <button class="gbtn" type="button" onclick="studentGoogle()"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 010-9.4l-7.9-6.1a24 24 0 000 21.6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.6-4.1-13.5-9.9l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>Continue with Google</button>
-      <small>We only use your name and email from Google. No password needed.</small>
+      <p><strong>Student login is coming soon.</strong> You can still browse colleges, take CUET mock tests and get free counselling.</p><a class="btn btn-primary" href="/colleges" data-nav>Browse colleges</a>
     </div></div></section>`;
   }
   if(S.editing || (S.profile && !S.profile.pathway && !S.profile.class_level && !S.skip) ){
@@ -971,8 +981,8 @@ function footer(){
           <p style="max-width:280px;color:#ABA9C6;font-size:13.5px;">College discovery and admission counselling platform — explore colleges, compare courses and fees, and connect with a counsellor.</p>
         </div>
         <div><h5>Explore</h5><a href="/colleges">Colleges</a><a href="/courses">Courses</a><a href="/online-degrees">Online Degrees</a><a href="/certificates">Industry Certificates</a><a href="/career-counselling">Career Counselling</a><a href="/study-abroad">Study Abroad</a><a href="/blogs">Blogs</a><a href="/education-loan">Education Loan</a><a href="/cuet" data-native>CUET 2027</a></div>
-        <div><h5>Company</h5><a href="/about">About Us</a><a href="/our-promise">Our Promise</a><a href="/faqs">FAQs</a><a href="/student">${State.student.user?'My student panel':'Student login'}</a><a href="/contact">Contact</a></div>
-        <div><h5>Contact Us</h5><a href="tel:+919950389803">📞 Call us: 9950389803</a><a href="mailto:exampoll77@gmail.com">✉️ exampoll77@gmail.com</a><span style="color:#ABA9C6;font-size:13.5px;">📍 Udhyog Vihar Phase 5, Gurugram, Haryana</span></div>
+        <div><h5>Company</h5><a href="/about">About Us</a><a href="/our-promise">Our Promise</a><a href="/faqs">FAQs</a><a href="/contact">Contact</a></div>
+        <div><h5>Contact Us</h5><a href="mailto:ask@exampoll.online">✉️ ask@exampoll.online</a><a href="mailto:ashish@exampoll.co">✉️ ashish@exampoll.co</a><span style="color:#ABA9C6;font-size:13.5px;">📍 Udhyog Vihar Phase 5, Gurugram, Haryana</span></div>
         <div><h5>Legal</h5><a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a></div>
       </div>
       <div class="foot-exams"><b>Entrance exams:</b> <a href="/exams" data-native>All exams</a><a href="/exams/neet-pg" data-native>NEET PG</a><a href="/exams/neet-ug" data-native>NEET UG</a><a href="/exams/jee-main" data-native>JEE Main</a><a href="/exams/cat" data-native>CAT</a><a href="/exams/clat" data-native>CLAT</a><a href="/exams/ipmat" data-native>IPMAT</a></div>
@@ -1139,8 +1149,8 @@ function pageHome(){
           <a class="pw-card" href="/study-abroad" data-nav>
             <span class="pw-ic"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span>
             <h3>Study Abroad</h3>
-            <p>Pick a country, see its colleges, and read the full IELTS guide.</p>
-            <ul><li>After 12th and PG options</li><li>IELTS preparation</li><li>Exam pattern and more</li></ul>
+            <p>We help you choose a university abroad and we run IELTS preparation to get you there.</p>
+            <ul><li>Universities in UAE, Australia and Canada</li><li>IELTS course with Exampoll</li><li>Free counselling for abroad admission</li></ul>
             <span class="pw-go">Explore study abroad</span>
           </a>
           <a class="pw-card" href="/job-ready-programs" data-native>
@@ -1346,7 +1356,7 @@ function closeCompare(){ State.compareOpen = false; render(); }
 function mobileCtaBar(){
   const r=String(State.route||'');
   if(r.startsWith('/college/')||r.startsWith('/admin')||r.startsWith('/student')||r==='/cuet') return '';
-  return `<div class="m-bar" role="region" aria-label="Quick actions"><a class="m-bar-b out" href="tel:+919950389803" aria-label="Call Exampoll on 9950389803">📞 Call us</a><button type="button" class="m-bar-b fill" onclick="openEnquiry(null,null)">Book free counselling</button></div>`;
+  return `<div class="m-bar" role="region" aria-label="Quick actions"><button type="button" class="m-bar-b fill" onclick="openEnquiry(null,null)">Book free counselling</button></div>`;
 }
 function compareBar(){
   if(!State.compareIds.length) return '';
@@ -1795,6 +1805,7 @@ function pageStudyAbroad(country){
             <p>Full details: test format, band score, study plan</p>
             <span class="go">Read IELTS guide →</span>
           </a></div>` : emptyState('No abroad universities listed yet','Our team is adding overseas universities — check back soon.','Talk to a counsellor',"openEnquiry(null,null)")}
+      <div class="od-cta" style="margin-top:28px;"><div><h2>Talk to a counsellor</h2><p>Free help with countries, universities, IELTS and student visa.</p></div><div class="od-cta-b"><button type="button" class="btn btn-primary btn-lg" onclick="openEnquiry(null,null)">Talk to a counsellor</button></div></div>
       </div>
     </section>`;
   }
@@ -1807,12 +1818,14 @@ function pageStudyAbroad(country){
         <div><span class="kicker">Study Abroad · ${countryMeta(country)} ${esc(country)}</span><h1>Universities &amp; courses in ${esc(country)}</h1><p>Compare universities, courses and fees for studying in ${esc(country)}.</p></div>
       </div>
       ${list.length? `<div class="grid-colleges">${list.map(collegeCard).join('')}</div>` : emptyState(`No universities listed for ${esc(country)} yet`,'Our team is onboarding this country — check back soon.','Talk to a counsellor',"openEnquiry(null,null)")}
+    <div class="od-cta" style="margin-top:28px;"><div><h2>Talk to a counsellor</h2><p>Free help with countries, universities, IELTS and student visa.</p></div><div class="od-cta-b"><button type="button" class="btn btn-primary btn-lg" onclick="openEnquiry(null,null)">Talk to a counsellor</button></div></div>
     </div>
   </section>`;
 }
 
 /* ================= ONLINE DEGREES ================= */
 function onlineTabColleges(tab){
+  if(tab==='all') return onlineDegreeColleges();
   return onlineDegreeColleges().filter(c=>{
     const cs=(c.courses||[]).filter(x=>x.mode==='Online' || c.onlineDegree);
     return cs.some(x=>{ const n=courseName(x.courseId), lv=courseLevel(x.courseId); const mba=/mba/i.test(n);
@@ -1845,6 +1858,7 @@ function odCard(c){
   const loc=`${esc(c.city)}, ${esc(c.state)}`;
   const art=`${c.imageUrl? `center/cover no-repeat url('${esc(c.imageUrl)}'), `:''}${gradientFor(c.id)}`;
   return `<article class="odc" data-cid="${c.id}">
+    ${c.imageUrl?`<div class="odc-img" role="img" aria-label="${esc(c.name)}" style="background-image:url('${esc(c.imageUrl)}')"></div>`:''}
     <div class="odc-top"><a class="odc-logo" href="/college/${c.id}" style="background:${art}" aria-label="${esc(c.name)}">${c.imageUrl?'':esc(initials(c.name))}</a>
       <div class="odc-id"><h3><a href="/college/${c.id}">${esc(c.name)}</a></h3><div class="odc-loc">${loc} · ★ ${c.rating}</div>${c.ranking?`<span class="uc-pill">${esc(c.ranking)}</span>`:'<span class="uc-pill ghost">Verified listing</span>'}</div>
       </div>
@@ -1856,8 +1870,8 @@ function odCard(c){
   </article>`;
 }
 function pageOnlineDegrees(){
-  const tab = State.onlineTab || 'ug', sort=State.onlineSort||'rating';
-  const TABS = {ug:{n:'UG Degrees',sub:'After Class 12',programs:['BBA','BCA','B.Com','BA']},pg:{n:'PG Degrees',sub:'After graduation',programs:['MCA','M.Com','MA','MSc']},mba:{n:'Online MBA',sub:'For graduates and professionals',programs:['General MBA','Marketing','Finance','HR','Business Analytics']}};
+  const tab = State.onlineTab || 'all', sort=State.onlineSort||'rating';
+  const TABS = {all:{n:'All Online Degrees',sub:'UG, PG and MBA',programs:['BBA','MBA','BCA','MCA']},ug:{n:'UG Degrees',sub:'After Class 12',programs:['BBA','BCA','B.Com','BA']},pg:{n:'PG Degrees',sub:'After graduation',programs:['MCA','M.Com','MA','MSc']},mba:{n:'Online MBA',sub:'For graduates and professionals',programs:['General MBA','Marketing','Finance','HR','Business Analytics']}};
   const T = TABS[tab];
   let list = onlineTabColleges(tab).slice();
   const feeOf=c=>{ const cs=odOnlineCourses(c); const v=minFee({courses:cs.length?cs:c.courses}); return v==null||!isFinite(v)?Infinity:v; };
@@ -2387,6 +2401,33 @@ function pageAbout(){
 
   <section class="section" style="padding-top:8px;">
     <div class="container" style="max-width:880px;">
+      <h2 style="font-size:22px;margin-bottom:14px;">What Exampoll offers</h2>
+      <div class="card-plain" style="padding:22px 28px;line-height:1.8;font-size:15px;">
+        <p style="margin:0 0 10px;">Exampoll is free for students. Searching colleges and talking to a counsellor cost nothing. We help students with college admissions, and we run a few paid skill courses.</p>
+        <ul style="margin:0;padding-left:20px;">
+          <li><a href="/colleges" data-nav>Colleges</a>: search and compare colleges across India.</li>
+          <li><a href="/online-degrees" data-nav>Online degrees</a>: UGC-recognised online programmes.</li>
+          <li><a href="/study-abroad" data-nav>Study abroad</a>: universities by country, with free counselling.</li>
+          <li><a href="/cuet" data-native>CUET 2027</a>: free notes, mock tests and colleges that accept CUET.</li>
+          <li><a href="/exams" data-native>Entrance exams</a>: exam pattern and college choices for NEET PG, NEET UG, IPMAT, CLAT and more.</li>
+          <li><a href="/ielts-preparation" data-native>IELTS preparation</a>: exam format, band scores and course details.</li>
+          <li><a href="/job-ready-programs" data-native>Job Ready programmes</a>: AI, coding, data and marketing courses with an Exampoll certificate.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container" style="max-width:880px;">
+      <h2 style="font-size:22px;margin-bottom:14px;">Founder</h2>
+      <div class="card-plain" style="padding:22px 28px;line-height:1.8;font-size:15px;">
+        <p style="margin:0;">Exampoll was founded by <strong>Ashish Arya</strong>. Questions or feedback: <a href="mailto:ask@exampoll.online">ask@exampoll.online</a> or <a href="mailto:ashish@exampoll.co">ashish@exampoll.co</a>. You can also <a href="https://wa.me/919950389803?text=Hello%20Exampoll" target="_blank" rel="noopener">message us on WhatsApp</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:8px;">
+    <div class="container" style="max-width:880px;">
       <h2 style="font-size:22px;margin-bottom:14px;">Exampoll for students</h2>
       <div class="card-plain" style="padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700;color:var(--purple);font-size:15px;">
         <span>Discover</span><span style="color:var(--slate-light);">→</span><span>Research</span><span style="color:var(--slate-light);">→</span><span>Compare</span><span style="color:var(--slate-light);">→</span><span>Understand</span><span style="color:var(--slate-light);">→</span><span>Decide</span>
@@ -2467,7 +2508,8 @@ function contactCopy(){
   return `<p>Searching for a college and not sure where to start? Search our listings first. Still stuck on a college, course or application? Send us an enquiry and a counsellor will get back to you — free of cost.</p>
   <button class="btn btn-primary" onclick="openEnquiry(null,null)">Get Free Counselling</button>
   <div style="margin-top:24px;display:flex;flex-direction:column;gap:6px;">
-    <span>✉️ <a href="mailto:exampoll77@gmail.com" style="color:var(--purple);font-weight:700;">exampoll77@gmail.com</a></span>
+    <span>✉️ <a href="mailto:ask@exampoll.online" style="color:var(--purple);font-weight:700;">ask@exampoll.online</a></span>
+    <span>✉️ <a href="mailto:ashish@exampoll.co" style="color:var(--purple);font-weight:700;">ashish@exampoll.co</a></span>
     <span>📍 <span style="color:var(--ink);">Udhyog Vihar Phase 5, Gurugram, Haryana</span></span>
   </div>`;
 }

@@ -1494,3 +1494,7 @@ a.pw-card:focus-visible{outline:3px solid #6A14C4;outline-offset:2px}
 .odc-btns .uc-b{font-size:16px;min-height:52px;font-weight:800;min-width:160px}
 .odc-btns .uc-b.fill{flex:2}
 @media(max-width:700px){.odc{padding:20px}.odc-top{grid-template-columns:64px 1fr}.odc-logo{width:64px;height:64px;font-size:22px}.odc-id h3{font-size:21px}}
+
+/* v40 */
+@media(max-width:900px){.m-bar{grid-template-columns:1fr!important}}
+.odc-img{height:170px;border-radius:14px;background-size:cover;background-position:center;margin:-6px 0 4px}
